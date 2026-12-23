@@ -1,4 +1,4 @@
-name: flagman
+name: Flag Outdated Packages
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   flagman:
-    uses: stiermid/flagman/.github/workflows/flagman.yml@master
+    uses: stiermid/flagman/.github/workflows/flagman.yml@v1
     secrets:
       AUR_USERNAME: ${{ secrets.AUR_USERNAME }}
       AUR_PASSWORD: ${{ secrets.AUR_PASSWORD }}
